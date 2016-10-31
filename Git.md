@@ -1,6 +1,7 @@
-##Adding a remote
+##push an existing repository from the command line
 ```
 git remote add origin https://github.com/user/repo.git
+git push -u origin master
 ```
 
 Ref: [Adding a remote](https://help.github.com/articles/adding-a-remote/)
