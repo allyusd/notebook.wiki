@@ -83,7 +83,16 @@ FILE(GLOB_RECURSE ALL_FILES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
   src/*.h src/*.cpp)
 ```
 
+Note:
+
+[Office document](https://cmake.org/cmake/help/v3.0/command/file.html) say:
+
+We do not recommend using GLOB to collect a list of source files from your source tree. If no CMakeLists.txt file changes when a source is added or removed then the generated build system cannot know when to ask CMake to regenerate.
+
+But I always clear and build, so i not have the problem.
+
 Ref:
+
 [CMake - Automatically add all files in a folder to a target?](http://stackoverflow.com/questions/18213683/cmake-how-locate-cpp-files-in-a-src-directory)
 
 [how to find all *.c files for Cmake build system](http://stackoverflow.com/questions/2110795/how-to-find-all-c-files-for-cmake-build-system)
