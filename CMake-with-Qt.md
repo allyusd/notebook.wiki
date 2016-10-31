@@ -1,4 +1,4 @@
-[CMakeLists.txt](https://github.com/allyusd/cmake/edit/master/qt/CMakeLists.txt)
+CMakeLists.txt - [Last Version](https://github.com/allyusd/cmake/blob/master/qt/CMakeLists.txt)
 
 ```
 cmake_minimum_required (VERSION 2.8.12)
@@ -63,6 +63,17 @@ Ref:
 [Add the installation prefix of “Qt5Widgets” to CMAKE_PREFIX_PATH](http://stackoverflow.com/questions/22215900/add-the-installation-prefix-of-qt5widgets-to-cmake-prefix-path)
 
 [AUTORCC](https://cmake.org/cmake/help/v3.7/manual/cmake-qt.7.html#autorcc)
+
+##add automoc file and autorcc file to group
+
+```
+# add automoc file and autorcc file to group
+source_group("zzzautofile" REGULAR_EXPRESSION "(.*_automoc\\.cpp|qrc_.*)")
+```
+
+Ref:
+
+[Hide <project>_automoc targets in CMake](http://stackoverflow.com/questions/36593180/hide-project-automoc-targets-in-cmake)
 
 Todo:
 
