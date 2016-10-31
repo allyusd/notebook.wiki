@@ -15,3 +15,13 @@ ops-class.org includes everything you need to learn about operating systems onli
 This is a list of Free Software network services and web applications which can be hosted locally.
 
 ##[Open Game Art](http://opengameart.org/)
+
+##[BDX](https://github.com/GoranM/bdx)
+
+BDX is a small 3D game engine
+
+##[造就優良的軟體開發團隊文化的要素有哪些？](https://softnshare.wordpress.com/2016/08/29/goodengineeringculture/)
+
+##[Protocol Buffers](https://github.com/google/protobuf)
+
+Google's data interchange format
