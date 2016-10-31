@@ -1,6 +1,6 @@
 [[Angular-CLI]]
 
-[[Angular 2.md]]
+[[Angular 2]]
 
 [[Google Spreadsheet API]]
 
