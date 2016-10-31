@@ -11,6 +11,7 @@ NPM 3 or higher
 ```
 ng new PROJECT_NAME --skip-npm
 cd PROJECT_NAME
+yarn install
 ng serve
 ```
 
@@ -26,7 +27,7 @@ Ref:
 ng github-pages:deploy --message "Optional commit message"
 ```
 
-##Updating angular-cli use yarn
+##Updating angular-cli with yarn
 ```
 yarn remove angular-cli
 yarn cache clean
