@@ -76,5 +76,19 @@ endforeach()
 
 Ref:[2013-06-18-cmake-automatic-source-groups.md](https://github.com/kylewm/kylewm.com-frozen-flask/blob/master/content/2013-06-18-cmake-automatic-source-groups.md)
 
-##Ref:
+##Use GLOB_RECURSE automatically add all files in a folder to a target
+
+```
+FILE(GLOB_RECURSE ALL_FILES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR}
+  src/*.h src/*.cpp)
+```
+
+Ref:
+[CMake - Automatically add all files in a folder to a target?](http://stackoverflow.com/questions/18213683/cmake-how-locate-cpp-files-in-a-src-directory)
+
+[how to find all *.c files for Cmake build system](http://stackoverflow.com/questions/2110795/how-to-find-all-c-files-for-cmake-build-system)
+
+[How to use cmake GLOB_RECURSE for only some subdirectories](http://stackoverflow.com/questions/27992346/how-to-use-cmake-glob-recurse-for-only-some-subdirectories)
+
+##Temp
 MSBuild MyProject.sln /p:Configuration=Release
