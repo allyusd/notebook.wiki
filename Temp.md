@@ -9,3 +9,9 @@
 ##[Hack The Kernel](https://www.ops-class.org/)
 
 ops-class.org includes everything you need to learn about operating systems online.
+
+##[Awesome-Selfhosted](https://github.com/Kickball/awesome-selfhosted)
+
+This is a list of Free Software network services and web applications which can be hosted locally.
+
+##[Open Game Art](http://opengameart.org/)
