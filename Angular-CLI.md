@@ -32,8 +32,13 @@ yarn remove angular-cli
 yarn cache clean
 yarn global add angular-cli
 ```
+
+If you type ng command have problem in windows, check [this](https://github.com/yarnpkg/yarn/issues/1324)
+
 Ref:
 
 [Updating angular-cli](https://github.com/angular/angular-cli#updating-angular-cli)
 
 [Migrating from npm](https://yarnpkg.com/en/docs/migrating-from-npm)
+
+[Wrong global path in windows ($basedir)](https://github.com/yarnpkg/yarn/issues/1324)
