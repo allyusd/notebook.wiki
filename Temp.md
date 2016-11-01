@@ -35,3 +35,7 @@ Google's data interchange format
 [GitLab Documentation - GitLab Container Registry](https://docs.gitlab.com/ee/user/project/container_registry.html)
 
 [GitLab Container Registry administration](https://gitlab.com/help/administration/container_registry.md)
+
+[情境領導模式](http://wiki.mbalib.com/zh-tw/%E6%83%85%E5%A2%83%E9%A2%86%E5%AF%BC%E6%A8%A1%E5%BC%8F)
+
+[Situational leadership theory](https://en.wikipedia.org/wiki/Situational_leadership_theory?utm_campaign=CodeTengu&utm_medium=web&utm_source=CodeTengu_66)
