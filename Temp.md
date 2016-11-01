@@ -27,3 +27,11 @@ BDX is a small 3D game engine
 Google's data interchange format
 
 ##[CommandLineFu](http://www.commandlinefu.com/commands/browse/sort-by-votes)
+
+##GitLab Container Registry
+
+[GitLab Container Registry](https://about.gitlab.com/2016/05/23/gitlab-container-registry/)
+
+[GitLab Documentation - GitLab Container Registry](https://docs.gitlab.com/ee/user/project/container_registry.html)
+
+[GitLab Container Registry administration](https://gitlab.com/help/administration/container_registry.md)
