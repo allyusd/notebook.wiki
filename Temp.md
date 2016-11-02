@@ -77,6 +77,8 @@ Google's data interchange format
 
 [別再戲稱PM是「下午才上班」！6指標，看產品經理的辛酸指數有多高 | SmartM 人才培訓網](https://www.smartlinkin.com.tw/article/1916)
 
-[]()
+[時間管理最重要的，是安排「優先順序」](http://topic.cheers.com.tw/issue/2016/master/article/article25.aspx)
+
+[進度落後不是開發者的錯，工作流程可能才是兇手！](http://www.inside.com.tw/2015/10/27/your-developers-arent-slow)
 
 []()
