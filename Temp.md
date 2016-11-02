@@ -59,7 +59,16 @@ Google's data interchange format
 [Google Tasks 工作表的 10 個待辦事項管理方法心得建議](http://www.playpcesor.com/2013/05/google-tasks-10.html)
 
 ##Raspberry Pi
+
 [Microsoft IoT Pack for Raspberry Pi 3 - w/ Raspberry Pi 3](https://www.adafruit.com/products/2733)
+
+[全新Raspberry Pi 3 Starter Kit](http://twcn.rs-online.com/web/p/processor-microcontroller-development-kits/8968119/)
+
+[Raspberry Pi Model B+](http://twcn.rs-online.com/web/p/processor-microcontroller-development-kits/8111284/)
+
+[Qt - Raspberry Pi Beginners Guide](https://wiki.qt.io/Raspberry_Pi_Beginners_Guide)
+
+[Native Build of Qt5 on a Raspberry Pi](http://wiki.qt.io/Native_Build_of_Qt5_on_a_Raspberry_Pi)
 
 ##Coding style
 
