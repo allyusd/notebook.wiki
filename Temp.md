@@ -105,3 +105,5 @@ Google's data interchange format
 [Joe的時間管理術01 - 基本知識](https://www.darencademy.com/article/view/id/3007)
 
 [主管不必監督，員工做事帶勁的祕訣](https://www.managertoday.com.tw/columns/view/53423)
+
+[程式設計師的時光傳話筒：過去的我，希望你能夠在工作前學會這 9 件事！](https://buzzorange.com/techorange/2014/08/13/9-things-i-learned-as-a-software-engineer/)
