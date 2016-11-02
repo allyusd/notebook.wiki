@@ -18,6 +18,11 @@ Windows 好用的 command line tool
 
 [介紹好用工具：Cmder ( 具有 Linux 溫度的 Windows 命令提示字元工具 )](http://blog.miniasp.com/post/2015/09/27/Useful-tool-Cmder.aspx)
 
+需要自動啟動 ssh-agent 的話，可以在 Cmder 目錄下的 config 下的 user-profile.cmd 找到下面這行將前面的註解取消
+```
+call "%GIT_INSTALL_ROOT%/cmd/start-ssh-agent.cmd"
+```
+
 ##[Desktops v2.0](http://technet.microsoft.com/zh-tw/sysinternals/cc817881) - Virtual desktops for Windows
 
 Windows 版本的虛擬桌面
