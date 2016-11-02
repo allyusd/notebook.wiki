@@ -57,3 +57,6 @@ Google's data interchange format
 [gTasks Pro](https://itunes.apple.com/tw/app/gtasks-pro-tasks-manager-for/id672241079?mt=8)
 
 [Google Tasks 工作表的 10 個待辦事項管理方法心得建議](http://www.playpcesor.com/2013/05/google-tasks-10.html)
+
+##Raspberry Pi
+[Microsoft IoT Pack for Raspberry Pi 3 - w/ Raspberry Pi 3](https://www.adafruit.com/products/2733)
