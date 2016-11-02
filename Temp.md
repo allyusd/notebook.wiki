@@ -64,3 +64,19 @@ Google's data interchange format
 ##Coding style
 
 [縮略字大小寫之惑：LINQHelper還是LinqHelper？](http://blog.darkthread.net/post-2015-10-08-acronym-capital-convention.aspx)
+
+##
+
+[【迷思】你被體脂肪率給束縛了嗎？](http://alicers323.pixnet.net/blog/post/219938924-%E3%80%90%E8%BF%B7%E6%80%9D%E3%80%91%E4%BD%A0%E8%A2%AB%E9%AB%94%E8%84%82%E8%82%AA%E7%8E%87%E7%B5%A6%E6%9D%9F%E7%B8%9B%E4%BA%86%E5%97%8E%EF%BC%9F)
+
+[不顧基礎代謝率的快速減肥，當心溜溜球效應和復胖](http://www.i-fit.com.tw/context/79.html)
+
+[溜溜球效應 - 維基百科，自由的百科全書](https://zh.wikipedia.org/zh-tw/%E6%BA%9C%E6%BA%9C%E7%90%83%E6%95%88%E5%BA%94)
+
+[總經理教我的事：怕麻煩別人，也不敢得罪人...小心誤了大事！｜經理人](https://www.managertoday.com.tw/columns/view/53249)
+
+[別再戲稱PM是「下午才上班」！6指標，看產品經理的辛酸指數有多高 | SmartM 人才培訓網](https://www.smartlinkin.com.tw/article/1916)
+
+[]()
+
+[]()
