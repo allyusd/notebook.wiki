@@ -60,3 +60,7 @@ Google's data interchange format
 
 ##Raspberry Pi
 [Microsoft IoT Pack for Raspberry Pi 3 - w/ Raspberry Pi 3](https://www.adafruit.com/products/2733)
+
+##Coding style
+
+[縮略字大小寫之惑：LINQHelper還是LinqHelper？](http://blog.darkthread.net/post-2015-10-08-acronym-capital-convention.aspx)
