@@ -90,4 +90,16 @@ Google's data interchange format
 
 [進度落後不是開發者的錯，工作流程可能才是兇手！](http://www.inside.com.tw/2015/10/27/your-developers-arent-slow)
 
+[CppCon 2015 Presentation Materials](https://github.com/erinus/CppCon2015)
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
 []()
