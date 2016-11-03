@@ -1,3 +1,0 @@
-[[CMake]]
-
-[[CMake with Qt]]
