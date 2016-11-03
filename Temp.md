@@ -114,9 +114,9 @@ Google's data interchange format
 
 [同程旅游5000个Docker实例上的CI实践](http://www.infoq.com/cn/presentations/ci-practice-on-ly-travel-5000-docker-instances)
 
-[]()
+[给游戏开发初学者的10条建议](http://www.cnblogs.com/cherry0327/p/6011227.html)
 
-[]()
+[Google's "Director of Engineering" Hiring Test](http://www.gwan.com/blog/20160405.html)
 
 []()
 
