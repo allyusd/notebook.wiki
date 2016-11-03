@@ -1,28 +1,26 @@
 Welcome to the Notebook wiki!
 
-Computer science (Wiki)
-
-- Software development 
-  - Build automation
-    - [[CMake]]
-    - [[CMake with Qt]]
-  - Computer programming
-    - [[Angular-CLI]]
-    - [[Angular 2]]
-    - [[Google Spreadsheet API]]
-    - [[JavaScript]]
-    - [[Qt]]
-  - Version control system
-    - [[Git]]
-  - [[Continuous integration]]
-  - [[Front-end web]]
-  - [[Translation]]
-- [[Tools]]
+Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
+* Software development 
+  * Build automation
+    * [[CMake]]
+    * [[CMake with Qt]]
+  * Computer programming
+    * [[Angular-CLI]]
+    * [[Angular 2]]
+    * [[Google Spreadsheet API]]
+    * [[JavaScript]]
+    * [[Qt]]
+  * Version control system
+    * [[Git]]
+  * [[Continuous integration]]
+  * [[Front-end web]]
+  * [[Translation]]
+* [[Tools]]
 
 [[人生]]
 
 Game
-
-- [[地下城物語]]
+* [[地下城物語]]
 
 [[Temp]]
