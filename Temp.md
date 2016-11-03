@@ -112,7 +112,7 @@ Google's data interchange format
 
 [只有聰明還不夠！成為 Google 重點栽培的人才，一定要有這4個能力](http://www.bnext.com.tw/article/37550/BN-2015-10-03-103625-84)
 
-[]()
+[同程旅游5000个Docker实例上的CI实践](http://www.infoq.com/cn/presentations/ci-practice-on-ly-travel-5000-docker-instances)
 
 []()
 
