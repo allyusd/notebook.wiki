@@ -1,5 +1,7 @@
 Welcome to the notebook wiki!
 
-[[Computer science]]
+[[Software development]](https://en.wikipedia.org/wiki/Computer_science)
+
+[[Tools]]
 
 [[Temp]]
