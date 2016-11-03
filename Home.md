@@ -1,7 +1,28 @@
-Welcome to the notebook wiki!
+Welcome to the Notebook wiki!
 
-Software development [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
+Computer science (Wiki)
 
-[[Tools]]
+- Software development 
+  - Build automation
+    - [[CMake]]
+    - [[CMake with Qt]]
+  - Computer programming
+    - [[Angular-CLI]]
+    - [[Angular 2]]
+    - [[Google Spreadsheet API]]
+    - [[JavaScript]]
+    - [[Qt]]
+  - Version control system
+    - [[Git]]
+  - [[Continuous integration]]
+  - [[Front-end web]]
+  - [[Translation]]
+- [[Tools]]
+
+[[人生]]
+
+Game
+
+- [[地下城物語]]
 
 [[Temp]]
