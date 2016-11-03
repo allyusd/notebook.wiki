@@ -24,7 +24,7 @@
 
 
 
-[時間管理（Time Management）](http://wiki.mbalib.com/zh-tw/%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86)
+[MBA智庫百科 - 時間管理（Time Management）](http://wiki.mbalib.com/zh-tw/%E6%97%B6%E9%97%B4%E7%AE%A1%E7%90%86)
 
 [10 個真的可以被具體執行的時間管理技巧](http://www.playpcesor.com/2013/10/10.html)
 
