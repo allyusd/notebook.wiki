@@ -1,6 +1,6 @@
 Welcome to the notebook wiki!
 
-[[Software development]](https://en.wikipedia.org/wiki/Computer_science)
+[Software development](https://en.wikipedia.org/wiki/Computer_science)
 
 [[Tools]]
 
