@@ -22,6 +22,10 @@ BDX is a small 3D game engine
 
 ##[造就優良的軟體開發團隊文化的要素有哪些？](https://softnshare.wordpress.com/2016/08/29/goodengineeringculture/)
 
+##[認真的軟體專業人必讀的經典之一The Pragmatic Programmer精華錄](https://softnshare.wordpress.com/2016/08/14/pragmaticprogrammer/)
+
+[精華條列原文](https://pragprog.com/the-pragmatic-programmer/extracts/tips)
+
 ##[Protocol Buffers](https://github.com/google/protobuf)
 
 Google's data interchange format
