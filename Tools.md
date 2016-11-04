@@ -46,3 +46,17 @@ Windows 版本的虛擬桌面
 [GanttProject 免費中文專案管理軟體下載，製作甘特圖快速教學](http://www.playpcesor.com/2016/09/ganttproject.html)
 
 [Gantter](https://gantter.com/) - Gantter is a project planning and management application running from a web-browser.
+
+## Fences 3.0
+
+[桌面上最簡潔專案管理！ Fences 3.0 我的整理法教學](http://www.playpcesor.com/2016/05/fences-30.html)
+
+建議可以試試看下面幾種 Fences 的桌面分類方法：
+
+[看板管理法](http://www.playpcesor.com/2015/01/evernote-trello-kanbanote.html)：待處理、處理中、處理完、其他參考
+
+[GTD 排程法](http://www.playpcesor.com/2015/01/pomotodo--pomodoro-gtd.html)：收集箱、今日清單、下一步清單、完成
+
+[柯維四象限](http://www.playpcesor.com/2013/07/evernote.html)：重要緊急、重要不緊急、緊急不重要、不緊急不重要
+
+簡單分類：專案A、專案B、專案C
