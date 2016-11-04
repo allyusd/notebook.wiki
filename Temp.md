@@ -54,6 +54,8 @@ Google's data interchange format
 
 [Container Summit 2016 - Agile Development with Container and Kubernetes](http://www.ithome.com.tw/video/109005)
 
+[Introducing the etcd Operator: Simplify etcd cluster configuration and management](https://coreos.com/blog/introducing-the-etcd-operator.html)
+
 ##Task Todo
 
 [Google Tasks](https://mail.google.com/tasks/canvas)
@@ -112,6 +114,6 @@ Google's data interchange format
 
 [Google's "Director of Engineering" Hiring Test](http://www.gwan.com/blog/20160405.html)
 
-[]()
+[The Power of Ten - 10 Rules for Writing Safety Critical Code](http://spinroot.com/p10/)
 
 []()
