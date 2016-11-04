@@ -38,3 +38,11 @@ Windows 版本的虛擬桌面
 ##[Q-Dir](http://www.softwareok.com/?seite=Freeware/Q-Dir) - the Quad Explorer
 
 可以同時呈現四個資料夾的檔案總管，也可以將目前資料夾路徑保存成我的最愛，超方便！
+
+## Gantter
+
+[GanttProject](http://www.ganttproject.biz/) - Free project scheduling and management app for Windows, OSX and Linux.
+
+[GanttProject 免費中文專案管理軟體下載，製作甘特圖快速教學](http://www.playpcesor.com/2016/09/ganttproject.html)
+
+[Gantter](https://gantter.com/) - Gantter is a project planning and management application running from a web-browser.
