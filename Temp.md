@@ -4,6 +4,11 @@
 
 ##[How can I run ssh-add automatically, without password prompt?](http://unix.stackexchange.com/questions/90853/how-can-i-run-ssh-add-automatically-without-password-prompt)
 
+```
+eval `ssh-agent`
+ssh-add xxxxxx
+```
+
 ##[How to Make a Computer Operating System in C++](https://www.gitbook.com/book/SamyPesse/how-to-create-an-operating-system)
 
 ##[Hack The Kernel](https://www.ops-class.org/)
