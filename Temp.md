@@ -10,6 +10,9 @@ chmod 400 ~/.ssh/id_rsa
 ssh-add ~/.ssh/id_rsa
 ```
 
+[ssh “permissions are too open” error](http://stackoverflow.com/questions/9270734/ssh-permissions-are-too-open-error)
+
+
 ##[How to Make a Computer Operating System in C++](https://www.gitbook.com/book/SamyPesse/how-to-create-an-operating-system)
 
 ##[Hack The Kernel](https://www.ops-class.org/)
