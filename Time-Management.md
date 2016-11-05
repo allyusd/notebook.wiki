@@ -73,3 +73,19 @@
 [時間管理技巧：以 30-40 歲的人生為例](http://i-chentsai.innovarad.tw/2016/06/time_management.html)
 
 [Joe的時間管理術01 - 基本知識](https://www.darencademy.com/article/view/id/3007)
+
+[利用這九個YouTube頻道，讓你用聽的變強。](http://justin0904.pixnet.net/blog/post/210315796)
+
+* [老沈一说](https://www.youtube.com/watch?v=sJlrNye3QDU&list=PLwmPBqRou8AOQxuSjoGu3_TsZ96b50-qJ)
+* [罗辑思维](https://www.youtube.com/user/logictalkshow)
+* [艺术很难吗 - Art is so easy！](https://www.youtube.com/channel/UCLwXrQxfMXJN9J0leING0Xg)
+* [鴻觀](https://www.youtube.com/watch?v=rIdWa380pCs&list=PLwmPBqRou8AOb_RPjM4gwTqPkzmXcpQB8)
+* [57金錢爆](https://www.youtube.com/user/The57Watcher/featured)
+* [57新聞王](https://www.youtube.com/user/newsking57)
+* [這一行不好賺](https://www.youtube.com/watch?v=gsXZn9xolVA&list=PLKJLie_GCWOwTxD6CVTHMYNWBhApld394)
+* []()
+* []()
+* []()
+* []()
+* []()
+
