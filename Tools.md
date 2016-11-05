@@ -60,3 +60,7 @@ Windows 版本的虛擬桌面
 [柯維四象限](http://www.playpcesor.com/2013/07/evernote.html)：重要緊急、重要不緊急、緊急不重要、不緊急不重要
 
 簡單分類：專案A、專案B、專案C
+
+## [MuseScore 2](https://musescore.org/)
+
+樂譜編譯軟體 - 免費 - 跨平台
