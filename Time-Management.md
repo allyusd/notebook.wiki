@@ -83,7 +83,7 @@
 * [57金錢爆](https://www.youtube.com/user/The57Watcher/featured)
 * [57新聞王](https://www.youtube.com/user/newsking57)
 * [這一行不好賺](https://www.youtube.com/watch?v=gsXZn9xolVA&list=PLKJLie_GCWOwTxD6CVTHMYNWBhApld394)
-* []()
+* [TEDxTaipei](https://www.youtube.com/user/TEDxTaipei)
 * []()
 * []()
 * []()
