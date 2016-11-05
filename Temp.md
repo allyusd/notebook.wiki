@@ -6,7 +6,8 @@
 
 ```
 eval `ssh-agent`
-ssh-add xxxxxx
+chmod 400 ~/.ssh/id_rsa
+ssh-add ~/.ssh/id_rsa
 ```
 
 ##[How to Make a Computer Operating System in C++](https://www.gitbook.com/book/SamyPesse/how-to-create-an-operating-system)
