@@ -56,3 +56,12 @@ Foo::~Foo() {}
 
 #include "foo.moc"
 ```
+
+
+## Checksum
+
+[QCryptographicHash](http://doc.qt.io/qt-5/qcryptographichash.html)
+
+[Online MD5](http://onlinemd5.com/)
+
+[Convert String - Online SHA256 Hash Generator](http://www.convertstring.com/Hash/SHA256)
