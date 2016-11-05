@@ -116,4 +116,24 @@ Google's data interchange format
 
 [The Power of Ten - 10 Rules for Writing Safety Critical Code](http://spinroot.com/p10/)
 
+#書單
+
+[被討厭的勇氣：自我啟發之父「阿德勒」的教導](http://www.books.com.tw/products/0010653153)
+
+[當責，從停止抱怨開始：克服被害者心態，才能交出成果、達成目標！](http://www.books.com.tw/products/0010588907)
+
+[QBQ!問題背後的問題](http://www.books.com.tw/products/0010245329)
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
 []()
