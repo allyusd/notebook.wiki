@@ -80,7 +80,30 @@ Google's data interchange format
 
 [縮略字大小寫之惑：LINQHelper還是LinqHelper？](http://blog.darkthread.net/post-2015-10-08-acronym-capital-convention.aspx)
 
-##
+## Ubuntu
+
+### install Qt5
+
+```
+sudo add-apt-repository -y ppa:beineri/opt-qt57-trusty
+sudo apt-get update
+sudo apt-get install -y qt-latest
+
+. "/opt/qt57/bin/qt57-env.sh"
+```
+
+### install latest gcc
+
+```
+sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
+sudo apt-get update
+sudo apt-get install -y gcc-6
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6
+```
+
+[How can i Update gcc 5.3 to 6.1?](http://askubuntu.com/questions/781972/how-can-i-update-gcc-5-3-to-6-1/781977)
+
+## Other
 
 [【迷思】你被體脂肪率給束縛了嗎？](http://alicers323.pixnet.net/blog/post/219938924-%E3%80%90%E8%BF%B7%E6%80%9D%E3%80%91%E4%BD%A0%E8%A2%AB%E9%AB%94%E8%84%82%E8%82%AA%E7%8E%87%E7%B5%A6%E6%9D%9F%E7%B8%9B%E4%BA%86%E5%97%8E%EF%BC%9F)
 
