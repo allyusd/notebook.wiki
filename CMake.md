@@ -99,5 +99,15 @@ Ref:
 
 [How to use cmake GLOB_RECURSE for only some subdirectories](http://stackoverflow.com/questions/27992346/how-to-use-cmake-glob-recurse-for-only-some-subdirectories)
 
+## Set startup project of a Visual Studio solution
+
+```
+set_property(DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR} PROPERTY VS_STARTUP_PROJECT ${PROJECT_NAME})
+```
+
+Ref:
+
+[How do I change the startup project of a Visual Studio solution via CMake?](http://stackoverflow.com/questions/7304625/how-do-i-change-the-startup-project-of-a-visual-studio-solution-via-cmake)
+
 ##Temp
 MSBuild MyProject.sln /p:Configuration=Release
