@@ -150,7 +150,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 
 [我是如何向老婆解釋MapReduce的？](http://www.aprilzephyr.com/blog/04242016/%E6%88%91%E6%98%AF%E5%A6%82%E4%BD%95%E5%90%91%E8%80%81%E5%A9%86%E8%A7%A3%E9%87%8BMapReduce%E7%9A%84%EF%BC%9F(%E8%BD%89)/)
 
-[]()
+[Advanced Data Structures](http://courses.csail.mit.edu/6.851/)
 
 []()
 
