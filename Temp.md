@@ -148,6 +148,20 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 
 [The Power of Ten - 10 Rules for Writing Safety Critical Code](http://spinroot.com/p10/)
 
+[我是如何向老婆解釋MapReduce的？](http://www.aprilzephyr.com/blog/04242016/%E6%88%91%E6%98%AF%E5%A6%82%E4%BD%95%E5%90%91%E8%80%81%E5%A9%86%E8%A7%A3%E9%87%8BMapReduce%E7%9A%84%EF%BC%9F(%E8%BD%89)/)
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
 #書單
 
 [被討厭的勇氣：自我啟發之父「阿德勒」的教導](http://www.books.com.tw/products/0010653153)
