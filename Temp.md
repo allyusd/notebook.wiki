@@ -51,6 +51,8 @@ Google's data interchange format
 
 [GitLab Container Registry administration](https://gitlab.com/help/administration/container_registry.md)
 
+[GitLab CI: Run jobs sequentially, in parallel or build a custom pipeline](https://about.gitlab.com/2016/07/29/the-basics-of-gitlab-ci/)
+
 ##[情境領導模式](http://wiki.mbalib.com/zh-tw/%E6%83%85%E5%A2%83%E9%A2%86%E5%AF%BC%E6%A8%A1%E5%BC%8F)
 
 [Situational leadership theory](https://en.wikipedia.org/wiki/Situational_leadership_theory?utm_campaign=CodeTengu&utm_medium=web&utm_source=CodeTengu_66)
@@ -157,8 +159,6 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 [主管不必監督，員工做事帶勁的祕訣](https://www.managertoday.com.tw/columns/view/53423)
 
 [程式設計師的時光傳話筒：過去的我，希望你能夠在工作前學會這 9 件事！](https://buzzorange.com/techorange/2014/08/13/9-things-i-learned-as-a-software-engineer/)
-
-[GitLab CI: Run jobs sequentially, in parallel or build a custom pipeline](https://about.gitlab.com/2016/07/29/the-basics-of-gitlab-ci/)
 
 [Unity新手利器 好用易上手的免費插件 Fungus](https://docs.google.com/spreadsheets/d/1_cGz-q2K20UtiFexOcxNbHDnqTnmFhRuZcMh2x0Mnr0/edit#gid=2121378085)
 
