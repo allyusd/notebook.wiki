@@ -154,6 +154,8 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 
 [程式設計師的時光傳話筒：過去的我，希望你能夠在工作前學會這 9 件事！](https://buzzorange.com/techorange/2014/08/13/9-things-i-learned-as-a-software-engineer/)
 
+[GitLab CI: Run jobs sequentially, in parallel or build a custom pipeline](https://about.gitlab.com/2016/07/29/the-basics-of-gitlab-ci/)
+
 [Unity新手利器 好用易上手的免費插件 Fungus](https://docs.google.com/spreadsheets/d/1_cGz-q2K20UtiFexOcxNbHDnqTnmFhRuZcMh2x0Mnr0/edit#gid=2121378085)
 
 [只有聰明還不夠！成為 Google 重點栽培的人才，一定要有這4個能力](http://www.bnext.com.tw/article/37550/BN-2015-10-03-103625-84)
