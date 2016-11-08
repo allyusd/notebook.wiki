@@ -162,6 +162,8 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 
 [给游戏开发初学者的10条建议](http://www.cnblogs.com/cherry0327/p/6011227.html)
 
+[為什麼大家要分享know-how？從遊戲分享社群現況，來看台灣遊戲產業的問題](https://rocket.cafe/talks/79746)
+
 [Google's "Director of Engineering" Hiring Test](http://www.gwan.com/blog/20160405.html)
 
 [The Power of Ten - 10 Rules for Writing Safety Critical Code](http://spinroot.com/p10/)
