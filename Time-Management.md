@@ -89,3 +89,4 @@
 * []()
 * []()
 
+[時間管理最重要的，是安排「優先順序」](http://topic.cheers.com.tw/issue/2016/master/article/article25.aspx)
