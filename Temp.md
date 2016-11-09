@@ -1,6 +1,8 @@
-##[creating a repo in gitlab using CLI](http://stackoverflow.com/questions/19585211/creating-a-repo-in-gitlab-using-cli)
+## SSH
 
-##[SSH Keys](http://bodhizazen.net/Tutorials/SSH_keys)
+[Is your SSH password revealed when you attempt to connect to the wrong server?](http://unix.stackexchange.com/questions/309938/is-your-ssh-password-revealed-when-you-attempt-to-connect-to-the-wrong-server)
+
+[SSH Keys](http://bodhizazen.net/Tutorials/SSH_keys)
 
 ##[How can I run ssh-add automatically, without password prompt?](http://unix.stackexchange.com/questions/90853/how-can-i-run-ssh-add-automatically-without-password-prompt)
 
@@ -45,6 +47,8 @@ Google's data interchange format
 
 ##GitLab Container Registry
 
+[creating a repo in gitlab using CLI](http://stackoverflow.com/questions/19585211/creating-a-repo-in-gitlab-using-cli)
+
 [GitLab Container Registry](https://about.gitlab.com/2016/05/23/gitlab-container-registry/)
 
 [GitLab Documentation - GitLab Container Registry](https://docs.gitlab.com/ee/user/project/container_registry.html)
@@ -86,6 +90,10 @@ Google's data interchange format
 [A better name for DevOps: 'continuous improvement'](http://www.zdnet.com/article/a-better-name-for-devops-continuous-improvement/?utm_content=bufferbee79&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
 
 [给 DevOps 初学者的入门指南](http://blog.flow.ci/devops-guide/)
+
+[個人如何敏捷化?](https://ruddyblog.wordpress.com/2016/10/12/%E5%80%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%95%8F%E6%8D%B7%E5%8C%96/)
+
+[]()
 
 []()
 
