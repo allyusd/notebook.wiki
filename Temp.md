@@ -83,6 +83,8 @@ Google's data interchange format
 
 [iThome Container Summit 2016 Day 2 簡易筆記心得](http://blog.chengweichen.com/2016/09/ithome-container-summit-2016-day-2.html)
 
+[A better name for DevOps: 'continuous improvement'](http://www.zdnet.com/article/a-better-name-for-devops-continuous-improvement/?utm_content=bufferbee79&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
+
 []()
 
 []()
