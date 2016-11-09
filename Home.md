@@ -1,6 +1,9 @@
 Welcome to the Notebook wiki!
 
 Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
+* Operating system
+  * Linux
+    * [[Ubuntu]]
 * Software development 
   * Build automation
     * [[CMake]]
