@@ -10,7 +10,7 @@ sudo apt-get install -y qt-latest
 . "/opt/qt57/bin/qt57-env.sh"
 ```
 
-### install latest gcc
+### install latest gcc (NOT TEST)
 
 ```
 sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
