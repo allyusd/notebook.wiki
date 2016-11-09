@@ -122,28 +122,6 @@ Google's data interchange format
 
 [縮略字大小寫之惑：LINQHelper還是LinqHelper？](http://blog.darkthread.net/post-2015-10-08-acronym-capital-convention.aspx)
 
-## Ubuntu
-
-### install Qt5
-
-```
-sudo add-apt-repository -y ppa:beineri/opt-qt57-trusty
-sudo apt-get update
-sudo apt-get install -y qt-latest
-
-. "/opt/qt57/bin/qt57-env.sh"
-```
-
-### install latest gcc
-
-```
-sudo add-apt-repository -y ppa:ubuntu-toolchain-r/test
-sudo apt-get update
-sudo apt-get install -y gcc-6
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /usr/bin/g++ g++ /usr/bin/g++-6
-```
-
-[How can i Update gcc 5.3 to 6.1?](http://askubuntu.com/questions/781972/how-can-i-update-gcc-5-3-to-6-1/781977)
 
 ## Other
 
@@ -156,8 +134,6 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 [總經理教我的事：怕麻煩別人，也不敢得罪人...小心誤了大事！｜經理人](https://www.managertoday.com.tw/columns/view/53249)
 
 [別再戲稱PM是「下午才上班」！6指標，看產品經理的辛酸指數有多高 | SmartM 人才培訓網](https://www.smartlinkin.com.tw/article/1916)
-
-[時間管理最重要的，是安排「優先順序」](http://topic.cheers.com.tw/issue/2016/master/article/article25.aspx)
 
 [進度落後不是開發者的錯，工作流程可能才是兇手！](http://www.inside.com.tw/2015/10/27/your-developers-arent-slow)
 
@@ -197,24 +173,3 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 
 []()
 
-#書單
-
-[被討厭的勇氣：自我啟發之父「阿德勒」的教導](http://www.books.com.tw/products/0010653153)
-
-[當責，從停止抱怨開始：克服被害者心態，才能交出成果、達成目標！](http://www.books.com.tw/products/0010588907)
-
-[QBQ!問題背後的問題](http://www.books.com.tw/products/0010245329)
-
-[]()
-
-[]()
-
-[]()
-
-[]()
-
-[]()
-
-[]()
-
-[]()
