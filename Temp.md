@@ -85,7 +85,7 @@ Google's data interchange format
 
 [A better name for DevOps: 'continuous improvement'](http://www.zdnet.com/article/a-better-name-for-devops-continuous-improvement/?utm_content=bufferbee79&utm_medium=social&utm_source=facebook.com&utm_campaign=buffer)
 
-[]()
+[给 DevOps 初学者的入门指南](http://blog.flow.ci/devops-guide/)
 
 []()
 
@@ -182,7 +182,7 @@ sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-6 60 --slave /u
 
 [Open-AudIT](http://www.open-audit.org/index.php)
 
-[]()
+[技术的执念](http://insights.thoughtworkers.org/obsession-og-technology/)
 
 []()
 
