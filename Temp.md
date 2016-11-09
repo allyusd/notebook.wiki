@@ -4,7 +4,7 @@
 
 [SSH Keys](http://bodhizazen.net/Tutorials/SSH_keys)
 
-##[How can I run ssh-add automatically, without password prompt?](http://unix.stackexchange.com/questions/90853/how-can-i-run-ssh-add-automatically-without-password-prompt)
+[How can I run ssh-add automatically, without password prompt?](http://unix.stackexchange.com/questions/90853/how-can-i-run-ssh-add-automatically-without-password-prompt)
 
 ```
 eval `ssh-agent`
@@ -13,7 +13,6 @@ ssh-add ~/.ssh/id_rsa
 ```
 
 [ssh “permissions are too open” error](http://stackoverflow.com/questions/9270734/ssh-permissions-are-too-open-error)
-
 
 ##[How to Make a Computer Operating System in C++](https://www.gitbook.com/book/SamyPesse/how-to-create-an-operating-system)
 
