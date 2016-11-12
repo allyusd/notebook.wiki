@@ -102,6 +102,12 @@ Google's data interchange format
 
 [個人如何敏捷化?](https://ruddyblog.wordpress.com/2016/10/12/%E5%80%8B%E4%BA%BA%E5%A6%82%E4%BD%95%E6%95%8F%E6%8D%B7%E5%8C%96/)
 
+[如何成功地在亚洲植入敏捷和DevOps](http://www.infoq.com/cn/articles/agile-success-asia)
+
+[]()
+
+[]()
+
 []()
 
 []()
