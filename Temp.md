@@ -80,6 +80,16 @@ Google's data interchange format
 
 [Quick Start Docker/Swarm on PI Zero](http://blog.alexellis.io/dockerswarm-pizero/)
 
+[通过 docker-compose 进行快速原型设计](https://linux.cn/article-7939-1.html)
+
+[Running Docker in production for 6 months](http://racknole.com/blog/running-docker-in-production-for-6-months/)
+
+[]()
+
+[]()
+
+[]()
+
 ## DevOps
 
 [iThome Container Summit 2016 Day 1 簡易筆記心得](http://blog.chengweichen.com/2016/09/ithome-container-summit-2016-day-1.html)
@@ -166,6 +176,16 @@ Google's data interchange format
 [Open-AudIT](http://www.open-audit.org/index.php)
 
 [技术的执念](http://insights.thoughtworkers.org/obsession-og-technology/)
+
+[Why Google Stores Billions of Lines of Code in a Single Repository](http://m.cacm.acm.org/magazines/2016/7/204032-why-google-stores-billions-of-lines-of-code-in-a-single-repository)
+
+[Single Page Application (SPA) for Enterprise App (Angular2 & WebApi)](http://www.codeproject.com/Articles/1139558/Single-Page-Application-SPA-for-Enterprise-App-Ang)
+
+[Node.js fs 模組 APIs 的三種類型](https://simeneer.blogspot.tw/2016/11/nodejs-fs-apis_12.html)
+
+[]()
+
+[]()
 
 []()
 
