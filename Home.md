@@ -21,7 +21,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * [[Translation]]
 * [[Tools]]
 
-[[Local community]]
+[[地域性技術社群|Local community]]
 
 [[人生]]
 
