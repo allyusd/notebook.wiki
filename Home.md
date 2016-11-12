@@ -21,6 +21,8 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * [[Translation]]
 * [[Tools]]
 
+[[Local community]]
+
 [[人生]]
 
 [[Time Management]]
