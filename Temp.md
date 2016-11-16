@@ -205,7 +205,11 @@ Google's data interchange format
 
 [Auth0 Webtasks：Auth0的沙盒解决方案](http://www.infoq.com/cn/news/2015/03/auth0-webtasks)
 
-[]()
+[Programming Principles](http://webpro.github.io/programming-principles/)
+
+[awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood)
+
+[GitLab, Consumer Driven Contracts, Helm and Kubernetes](https://medium.com/@enxebre/gitlab-consumer-driven-contracts-helm-and-kubernetes-b7235a60a1cb#.hla0aqgi9)
 
 []()
 
