@@ -211,6 +211,8 @@ Google's data interchange format
 
 [GitLab, Consumer Driven Contracts, Helm and Kubernetes](https://medium.com/@enxebre/gitlab-consumer-driven-contracts-helm-and-kubernetes-b7235a60a1cb#.hla0aqgi9)
 
+[Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking)
+
 []()
 
 []()
