@@ -213,7 +213,7 @@ Google's data interchange format
 
 [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking)
 
-[]()
+[Automated Image Builds with Jenkins, Packer, and Kubernetes](https://cloud.google.com/solutions/automated-build-images-with-jenkins-kubernetes)
 
 []()
 
