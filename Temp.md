@@ -84,7 +84,7 @@ Google's data interchange format
 
 [Running Docker in production for 6 months](http://racknole.com/blog/running-docker-in-production-for-6-months/)
 
-[]()
+[DockOne微信分享( 九十二）：如何使用 Node.js 和 Docker 构建高质量的微服务](http://dockone.io/article/1803)
 
 []()
 
@@ -190,6 +190,24 @@ Google's data interchange format
 [Node.js fs 模組 APIs 的三種類型](https://simeneer.blogspot.tw/2016/11/nodejs-fs-apis_12.html)
 
 [Learn SQL Injection from this Free Online Interactive Demo](https://www.codebashing.com/sql_demo)
+
+[Angular 2 and Node js - Login and Registration System](https://www.youtube.com/watch?v=v8pNccac4VE)
+
+[Json web token (jwt) 介绍](http://footearth.github.io/201506/jwt.html)
+
+[使用JSON Web令牌无Cookie验证：一个Larvel和AngularJS案例](http://qqucg.com/211.html)
+
+[JSON Web Token](https://blog.othree.net/log/2016/08/13/json-web-token/)
+
+[Token-Based Authentication With AngularJS & NodeJS](https://code.tutsplus.com/tutorials/token-based-authentication-with-angularjs-nodejs--cms-22543)
+
+[Serverless 架構綜述](https://read01.com/mDK554.html)
+
+[Auth0 Webtasks：Auth0的沙盒解决方案](http://www.infoq.com/cn/news/2015/03/auth0-webtasks)
+
+[]()
+
+[]()
 
 []()
 
