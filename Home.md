@@ -24,6 +24,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Zabbix]]
   * [[Translation]]
 * [[Tools]]
+  * [[SSH Server]]
 
 [[地域性技術社群|Local community]]
 
