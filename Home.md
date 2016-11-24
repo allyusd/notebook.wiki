@@ -19,6 +19,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Git]]
   * [[Continuous integration]]
   * [[Configuration management]]
+    * [[Ansible]]
   * [[Monitor]]
     * [[Zabbix]]
   * [[Translation]]
