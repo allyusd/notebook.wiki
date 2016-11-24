@@ -20,7 +20,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * [[Front-end web]]
   * [[Translation]]
   * [[Monitor]]
-   * [[Zabbix]]
+    * [[Zabbix]]
 * [[Tools]]
 
 [[地域性技術社群|Local community]]
