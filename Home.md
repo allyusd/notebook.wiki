@@ -5,6 +5,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * Linux
     * [[Ubuntu]]
 * Software development 
+  * [[Front-end web]]
   * Build automation
     * [[CMake]]
     * [[CMake with Qt]]
@@ -17,10 +18,10 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * Version control system
     * [[Git]]
   * [[Continuous integration]]
-  * [[Front-end web]]
-  * [[Translation]]
+  * [[Configuration management]]
   * [[Monitor]]
     * [[Zabbix]]
+  * [[Translation]]
 * [[Tools]]
 
 [[地域性技術社群|Local community]]
