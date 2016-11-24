@@ -19,6 +19,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * [[Continuous integration]]
   * [[Front-end web]]
   * [[Translation]]
+  * [[Monitor]]
 * [[Tools]]
 
 [[地域性技術社群|Local community]]
