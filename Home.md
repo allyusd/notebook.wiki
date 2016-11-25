@@ -23,6 +23,8 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * [[Monitor]]
     * [[Zabbix]]
   * [[Binary repository manager]]
+  * [[Static program analysis]]
+    * [[Cppcheck]]
   * [[Translation]]
 * [[Tools]]
   * [[SSH Server]]
