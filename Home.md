@@ -18,9 +18,9 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * Version control system
     * [[Git]]
   * [[Continuous integration]]
-  * [[Configuration management]]
+  * Configuration management
     * [[Ansible]]
-  * [[Monitor]]
+  * Monitor
     * [[Zabbix]]
   * [[Binary repository manager]]
   * Static program analysis
