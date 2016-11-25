@@ -22,6 +22,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Ansible]]
   * [[Monitor]]
     * [[Zabbix]]
+  * [[Binary repository manager]]
   * [[Translation]]
 * [[Tools]]
   * [[SSH Server]]
