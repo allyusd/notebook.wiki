@@ -9,7 +9,7 @@ sudo apt-get install cppcheck
 ## Checking
 
 ```
-cppcheck .
+cppcheck . --enable=all
 ```
 
 [[Linux] - cppcheck 靜態程式分析工具](http://ivan7645.github.io/2016/07/01/linux_cppcheck/)
