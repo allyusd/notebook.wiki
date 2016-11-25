@@ -86,6 +86,12 @@ Google's data interchange format
 
 [DockOne微信分享( 九十二）：如何使用 Node.js 和 Docker 构建高质量的微服务](http://dockone.io/article/1803)
 
+[Uniform Development by Docker & QEMU by philipzh in raspberry-pi](http://www.instructables.com/id/Uniform-Development-by-Docker-QEMU/?ALLSTEPS)
+
+[義守大學 docker 研習營](https://docs.google.com/presentation/d/1pBBTzAbKAYTDXDE6ZDZzQkFKzFisMPQB8T96o1-N7po/pub?start=false&loop=false&delayms=3000&slide=id.p)
+
+[]()
+
 []()
 
 []()
