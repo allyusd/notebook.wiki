@@ -221,6 +221,16 @@ Google's data interchange format
 
 [Automated Image Builds with Jenkins, Packer, and Kubernetes](https://cloud.google.com/solutions/automated-build-images-with-jenkins-kubernetes)
 
+[程序员之网络安全系列](http://www.cnblogs.com/cnblogsfans/p/5112167.html)
+
+[dokan - a user mode file system for Windows](https://dokan-dev.github.io/)
+
+[All things Linux containers](http://containerz.info/)
+
+[Docker & GitLab](https://docs.google.com/presentation/d/15Vnggja-2CgQaCjnoMiKy-6Ha54IQiZzdBCOgRTEJoU/pub?start=false&loop=false&delayms=3000&slide=id.g181a706741_0_168)
+
+[来自Google的DevOps理念及实践](http://mp.weixin.qq.com/s?__biz=MzA5OTAyNzQ2OA%3D%3D&mid=2649692520&idx=1&sn=7dfe3bdb8f29dabcd9b27d0998a1702e&chksm=8893260bbfe4af1d71cabd834c8fa63d89d6038a6b8dcefda3db7229410917c5a1746a2f2409&mpshare=1&scene=1&srcid=11200LuJtMh0r4i1TxVGAm4N#rd)
+
 []()
 
 []()
