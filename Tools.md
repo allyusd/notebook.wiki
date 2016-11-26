@@ -2,11 +2,11 @@
 
 真正所見即所得 (WYSIWYG) 的 markdown Editor，不是用 Preview 分割視窗那種方法。
 
-##[yEd](http://www.yworks.com/products/yed)
+### [yEd](http://www.yworks.com/products/yed)
 
 流程圖軟體  Free and cross-platform
 
-##[Cmder](http://cmder.net/) - Portable console emulator for Windows
+### [Cmder](http://cmder.net/) - Portable console emulator for Windows
 
 Windows 好用的 command line tool
 
@@ -17,11 +17,11 @@ Windows 好用的 command line tool
 call "%GIT_INSTALL_ROOT%/cmd/start-ssh-agent.cmd"
 ```
 
-##[Desktops v2.0](http://technet.microsoft.com/zh-tw/sysinternals/cc817881) - Virtual desktops for Windows
+### [Desktops v2.0](http://technet.microsoft.com/zh-tw/sysinternals/cc817881) - Virtual desktops for Windows
 
 Windows 版本的虛擬桌面
 
-##[Screenshot Captor](http://www.donationcoder.com/Software/Mouser/screenshotcaptor/) - an award-winning screenshot capturing program
+### [Screenshot Captor](http://www.donationcoder.com/Software/Mouser/screenshotcaptor/) - an award-winning screenshot capturing program
 
 好用強大的螢幕截圖軟體
 
@@ -29,11 +29,7 @@ Windows 版本的虛擬桌面
 
 [Screenshot Captor 免費截圖軟體完美抓圖windows 7視窗](http://www.playpcesor.com/2012/02/screenshot-captor-windows-7.html)
 
-##[Q-Dir](http://www.softwareok.com/?seite=Freeware/Q-Dir) - the Quad Explorer
-
-可以同時呈現四個資料夾的檔案總管，也可以將目前資料夾路徑保存成我的最愛，超方便！
-
-## Gantter
+### Gantter
 
 [GanttProject](http://www.ganttproject.biz/) - Free project scheduling and management app for Windows, OSX and Linux.
 
@@ -41,7 +37,7 @@ Windows 版本的虛擬桌面
 
 [Gantter](https://gantter.com/) - Gantter is a project planning and management application running from a web-browser.
 
-## Fences 3.0
+### Fences 3.0
 
 [桌面上最簡潔專案管理！ Fences 3.0 我的整理法教學](http://www.playpcesor.com/2016/05/fences-30.html)
 
@@ -64,6 +60,10 @@ Windows 版本的虛擬桌面
 ### 7-Zip
 
 [Is there any way to get portable apps to register in the Explorer context menu?](http://superuser.com/questions/297555/is-there-any-way-to-get-portable-apps-to-register-in-the-explorer-context-menu)
+
+### [Q-Dir](http://www.softwareok.com/?seite=Freeware/Q-Dir) - the Quad Explorer
+
+可以同時呈現四個資料夾的檔案總管，也可以將目前資料夾路徑保存成我的最愛，超方便！
 
 ### [Freeplane](http://freeplane.sourceforge.net/)
 
