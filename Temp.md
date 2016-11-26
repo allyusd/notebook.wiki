@@ -1,7 +1,7 @@
 ## mklink
 
 ```
-mklink /d d_drive \\Vboxsrv\d_drive
+C:\>mklink /d d_drive \\Vboxsrv\d_drive
 ```
 
 ## SSH
