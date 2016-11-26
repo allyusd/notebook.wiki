@@ -1,3 +1,9 @@
+## mklink
+
+```
+mklink /d d_drive \\Vboxsrv\d_drive
+```
+
 ## SSH
 
 [Is your SSH password revealed when you attempt to connect to the wrong server?](http://unix.stackexchange.com/questions/309938/is-your-ssh-password-revealed-when-you-attempt-to-connect-to-the-wrong-server)
