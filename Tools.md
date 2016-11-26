@@ -57,13 +57,13 @@ Windows 版本的虛擬桌面
 
 ## [PortableApps](http://portableapps.com/)
 
-### 7-Zip
-
-[Is there any way to get portable apps to register in the Explorer context menu?](http://superuser.com/questions/297555/is-there-any-way-to-get-portable-apps-to-register-in-the-explorer-context-menu)
-
 ### [Q-Dir](http://www.softwareok.com/?seite=Freeware/Q-Dir) - the Quad Explorer
 
 可以同時呈現四個資料夾的檔案總管，也可以將目前資料夾路徑保存成我的最愛，超方便！
+
+### 7-Zip
+
+[Is there any way to get portable apps to register in the Explorer context menu?](http://superuser.com/questions/297555/is-there-any-way-to-get-portable-apps-to-register-in-the-explorer-context-menu)
 
 ### [Freeplane](http://freeplane.sourceforge.net/)
 
