@@ -64,3 +64,9 @@ Windows 版本的虛擬桌面
 ## [MuseScore 2](https://musescore.org/)
 
 樂譜編譯軟體 - 免費 - 跨平台
+
+## [PortableApps](http://portableapps.com/)
+
+7-Zip
+
+[Is there any way to get portable apps to register in the Explorer context menu?](http://superuser.com/questions/297555/is-there-any-way-to-get-portable-apps-to-register-in-the-explorer-context-menu)
