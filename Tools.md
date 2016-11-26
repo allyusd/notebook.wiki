@@ -1,12 +1,6 @@
-##[Typora](http://www.typora.io/)
+### [Typora](http://www.typora.io/)
 
 真正所見即所得 (WYSIWYG) 的 markdown Editor，不是用 Preview 分割視窗那種方法。
-
-##[Freeplane](http://freeplane.sourceforge.net/)
-
-心智圖軟體 Free and cross-platform
-
-[Portable Freeplane](http://freeplane.sourceforge.net/wiki/index.php/Portable_Freeplane)
 
 ##[yEd](http://www.yworks.com/products/yed)
 
@@ -67,6 +61,12 @@ Windows 版本的虛擬桌面
 
 ## [PortableApps](http://portableapps.com/)
 
-7-Zip
+### 7-Zip
 
 [Is there any way to get portable apps to register in the Explorer context menu?](http://superuser.com/questions/297555/is-there-any-way-to-get-portable-apps-to-register-in-the-explorer-context-menu)
+
+### [Freeplane](http://freeplane.sourceforge.net/)
+
+心智圖軟體 Free and cross-platform
+
+[Portable Freeplane](http://freeplane.sourceforge.net/wiki/index.php/Portable_Freeplane)
