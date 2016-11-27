@@ -34,6 +34,8 @@ for D in */; do my_command; done
 
 ### for each directory 7zip
 
+沒有考慮非目錄的存在
+
 ```
-for D in */; do 7z a $D.7z $D; done
+for D in *; do 7z a $D.7z $D; done
 ```
