@@ -239,6 +239,16 @@ Google's data interchange format
 
 [如何组建和激励工程师团队](http://www.infoq.com/cn/news/2016/12/how-set-motivate-Engineers-team)
 
+[A Study Path for Game Programmer](https://github.com/miloyip/game-programmer)
+
+[]()
+
+[]()
+
+[]()
+
+[]()
+
 []()
 
 []()
