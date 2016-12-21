@@ -70,3 +70,5 @@ Windows 版本的虛擬桌面
 心智圖軟體 Free and cross-platform
 
 [Portable Freeplane](http://freeplane.sourceforge.net/wiki/index.php/Portable_Freeplane)
+
+[心智圖方法教學我的真實經驗版，發散到收納複雜思考的9步驟](http://www.playpcesor.com/2016/12/mind-map-tips.html)
