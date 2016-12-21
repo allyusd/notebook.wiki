@@ -12,3 +12,6 @@
 
 [ng2-table](https://github.com/valor-software/ng2-table)
 
+## Ref
+[Single Page Application (SPA) for Enterprise App (Angular2 & WebApi) - Part 1 - Overview](https://www.codeproject.com/Articles/1139558/Single-Page-Application-SPA-for-Enterprise-App-Ang)
+
