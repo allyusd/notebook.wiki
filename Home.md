@@ -20,7 +20,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * Version control system
     * [[Git]]
   * [[Continuous integration]]
-  * [[Configuration management / Infrastructure as Code|Configuration management]
+  * [[Configuration management / Infrastructure as Code|Configuration management]]
     * [[Ansible]]
   * Monitor
     * [[Zabbix]]
