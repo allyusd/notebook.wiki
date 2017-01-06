@@ -36,8 +36,6 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
 
 [[人生|Life]]
 
-[[人生]]
-
 [[Time Management]]
 
 [[Book List]]
