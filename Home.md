@@ -16,6 +16,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Google Spreadsheet API]]
     * [[JavaScript]]
     * [[Qt]]
+    * [[LLVM]]
   * Script command
     * [[Bash script]]
   * Version control system
