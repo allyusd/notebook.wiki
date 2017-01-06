@@ -34,6 +34,8 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
 
 [[地域性技術社群|Local community]]
 
+[[人生|Life]]
+
 [[人生]]
 
 [[Time Management]]
