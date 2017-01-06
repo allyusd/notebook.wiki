@@ -6,6 +6,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Ubuntu]]
 * Software development 
   * [[Front-end web]]
+  * [[DataBase]]
   * Build automation
     * [[CMake]]
     * [[CMake with Qt]]
