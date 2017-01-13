@@ -241,7 +241,7 @@ Google's data interchange format
 
 [A Study Path for Game Programmer](https://github.com/miloyip/game-programmer)
 
-[]()
+[Some setup scripts for security research tools](https://github.com/zardus/ctf-tools)
 
 []()
 
