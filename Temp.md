@@ -118,7 +118,7 @@ Google's data interchange format
 
 [来自Google的DevOps理念及实践](http://mp.weixin.qq.com/s?__biz=MzA5OTAyNzQ2OA%3D%3D&mid=2649692520&idx=1&sn=7dfe3bdb8f29dabcd9b27d0998a1702e&chksm=8893260bbfe4af1d71cabd834c8fa63d89d6038a6b8dcefda3db7229410917c5a1746a2f2409&mpshare=1&scene=1&srcid=11200LuJtMh0r4i1TxVGAm4N#rd)
 
-[]()
+[Open Sourcing Screwdriver, Yahoo’s Continuous Delivery Build System for Dynamic Infrastructure](https://yahooeng.tumblr.com/post/155765242061/open-sourcing-screwdriver-yahoos-continuous)
 
 []()
 
