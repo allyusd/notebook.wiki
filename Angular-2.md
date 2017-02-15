@@ -15,3 +15,4 @@
 ## Ref
 [Single Page Application (SPA) for Enterprise App (Angular2 & WebApi) - Part 1 - Overview](https://www.codeproject.com/Articles/1139558/Single-Page-Application-SPA-for-Enterprise-App-Ang)
 
+[在 Angular 專案中整合部分 jQuery 程式碼的方法 (簡易版)](https://www.youtube.com/watch?v=NAQWOA0rC0c)
