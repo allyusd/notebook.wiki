@@ -21,7 +21,6 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Bash script]]
   * Version control system
     * [[Git]]
-  * [[DataBase]]
   * [[Continuous integration]]
   * [[Configuration management / Infrastructure as Code|Configuration management]]
     * [[Ansible]]
