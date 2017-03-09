@@ -3,3 +3,5 @@
 [Is PostgreSQL good enough?](http://renesd.blogspot.tw/2017/02/is-postgresql-good-enough.html)
 
 [下載 SQL Server Management Studio (SSMS)](https://msdn.microsoft.com/zh-tw/library/mt238290.aspx)
+
+[creating database and table with postgresql(pgAdmin)](https://www.youtube.com/watch?v=LsvnHAZ9Lv8)
