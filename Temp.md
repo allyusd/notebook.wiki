@@ -243,7 +243,7 @@ Google's data interchange format
 
 [Some setup scripts for security research tools](https://github.com/zardus/ctf-tools)
 
-[]()
+[Learn how to design large scale systems. Prep for the system design interview.](https://github.com/donnemartin/system-design-primer)
 
 []()
 
