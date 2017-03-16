@@ -146,10 +146,23 @@ Google's data interchange format
 
 [Native Build of Qt5 on a Raspberry Pi](http://wiki.qt.io/Native_Build_of_Qt5_on_a_Raspberry_Pi)
 
-##Coding style
+## Coding style
 
 [縮略字大小寫之惑：LINQHelper還是LinqHelper？](http://blog.darkthread.net/post-2015-10-08-acronym-capital-convention.aspx)
 
+## Guide
+
+[語意化版本 2.0.0](http://semver.org/lang/zh-TW/)
+
+[AngularJS Git Commit Message Conventions](https://docs.google.com/document/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/edit)
+
+[如何維護更新日誌](http://keepachangelog.com/zh-TW/0.3.0/)
+
+[]()
+
+[]()
+
+[]()
 
 ## Other
 
