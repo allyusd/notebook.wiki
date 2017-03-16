@@ -258,7 +258,7 @@ Google's data interchange format
 
 [Learn how to design large scale systems. Prep for the system design interview.](https://github.com/donnemartin/system-design-primer)
 
-[]()
+[The Architecture of Open Source Applications](http://aosabook.org/en/index.html)
 
 []()
 
