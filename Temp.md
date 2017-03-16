@@ -78,6 +78,8 @@ Google's data interchange format
 
 [Introducing the etcd Operator: Simplify etcd cluster configuration and management](https://coreos.com/blog/introducing-the-etcd-operator.html)
 
+[How to deploy HA PostgreSQL cluster on Kubernetes](https://medium.com/@SergeyNuzhdin/3bf9ed60c64f)
+
 ## Docker
 
 [通过 docker-compose 进行快速原型设计](https://linux.cn/article-7939-1.html)
