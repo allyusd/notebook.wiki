@@ -20,37 +20,37 @@ ssh-add ~/.ssh/id_rsa
 
 [ssh “permissions are too open” error](http://stackoverflow.com/questions/9270734/ssh-permissions-are-too-open-error)
 
-##[How to Make a Computer Operating System in C++](https://www.gitbook.com/book/SamyPesse/how-to-create-an-operating-system)
+## [How to Make a Computer Operating System in C++](https://www.gitbook.com/book/SamyPesse/how-to-create-an-operating-system)
 
-##[Hack The Kernel](https://www.ops-class.org/)
+## [Hack The Kernel](https://www.ops-class.org/)
 
 ops-class.org includes everything you need to learn about operating systems online.
 
-##[Awesome-Selfhosted](https://github.com/Kickball/awesome-selfhosted)
+## [Awesome-Selfhosted](https://github.com/Kickball/awesome-selfhosted)
 
 This is a list of Free Software network services and web applications which can be hosted locally.
 
-##[Open Game Art](http://opengameart.org/)
+## [Open Game Art](http://opengameart.org/)
 
-##[BDX](https://github.com/GoranM/bdx)
+## [BDX](https://github.com/GoranM/bdx)
 
 BDX is a small 3D game engine
 
-##[造就優良的軟體開發團隊文化的要素有哪些？](https://softnshare.wordpress.com/2016/08/29/goodengineeringculture/)
+## [造就優良的軟體開發團隊文化的要素有哪些？](https://softnshare.wordpress.com/2016/08/29/goodengineeringculture/)
 
-##[認真的軟體專業人必讀的經典之一The Pragmatic Programmer精華錄](https://softnshare.wordpress.com/2016/08/14/pragmaticprogrammer/)
+## [認真的軟體專業人必讀的經典之一The Pragmatic Programmer精華錄](https://softnshare.wordpress.com/2016/08/14/pragmaticprogrammer/)
 
 [精華條列原文](https://pragprog.com/the-pragmatic-programmer/extracts/tips)
 
 [成功程式設計師凌駕於他人的五個關鍵思維](https://softnshare.wordpress.com/2016/07/19/mindsetofsuccessfulprogrammer/)
 
-##[Protocol Buffers](https://github.com/google/protobuf)
+## [Protocol Buffers](https://github.com/google/protobuf)
 
 Google's data interchange format
 
-##[CommandLineFu](http://www.commandlinefu.com/commands/browse/sort-by-votes)
+## [CommandLineFu](http://www.commandlinefu.com/commands/browse/sort-by-votes)
 
-##GitLab Container Registry
+## GitLab Container Registry
 
 [creating a repo in gitlab using CLI](http://stackoverflow.com/questions/19585211/creating-a-repo-in-gitlab-using-cli)
 
@@ -62,11 +62,11 @@ Google's data interchange format
 
 [GitLab CI: Run jobs sequentially, in parallel or build a custom pipeline](https://about.gitlab.com/2016/07/29/the-basics-of-gitlab-ci/)
 
-##[情境領導模式](http://wiki.mbalib.com/zh-tw/%E6%83%85%E5%A2%83%E9%A2%86%E5%AF%BC%E6%A8%A1%E5%BC%8F)
+## [情境領導模式](http://wiki.mbalib.com/zh-tw/%E6%83%85%E5%A2%83%E9%A2%86%E5%AF%BC%E6%A8%A1%E5%BC%8F)
 
 [Situational leadership theory](https://en.wikipedia.org/wiki/Situational_leadership_theory?utm_campaign=CodeTengu&utm_medium=web&utm_source=CodeTengu_66)
 
-##Web
+## Web
 
 [Data Table](https://editor.datatables.net/examples/styling/bootstrap)
 
@@ -126,7 +126,7 @@ Google's data interchange format
 
 []()
 
-##Task Todo
+## Task Todo
 
 [Google Tasks](https://mail.google.com/tasks/canvas)
 
@@ -134,7 +134,7 @@ Google's data interchange format
 
 [Google Tasks 工作表的 10 個待辦事項管理方法心得建議](http://www.playpcesor.com/2013/05/google-tasks-10.html)
 
-##Raspberry Pi
+## Raspberry Pi
 
 [Microsoft IoT Pack for Raspberry Pi 3 - w/ Raspberry Pi 3](https://www.adafruit.com/products/2733)
 
