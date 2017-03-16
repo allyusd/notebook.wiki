@@ -120,7 +120,7 @@ Google's data interchange format
 
 [Open Sourcing Screwdriver, Yahoo’s Continuous Delivery Build System for Dynamic Infrastructure](https://yahooeng.tumblr.com/post/155765242061/open-sourcing-screwdriver-yahoos-continuous)
 
-[]()
+[the DevOps journey (3) - 為何需要開發流程『自動化』](http://studyhost.blogspot.tw/2017/03/the-devops-journey-3.html)
 
 []()
 
