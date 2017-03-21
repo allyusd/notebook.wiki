@@ -262,7 +262,7 @@ Google's data interchange format
 
 [The Architecture of Open Source Applications](http://aosabook.org/en/index.html)
 
-[]()
+[多語系網頁在設計上該考慮什麼，才能有好的使用者體驗？](https://designtongue.me/ux-design-for-internationalization/)
 
 []()
 
