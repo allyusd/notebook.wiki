@@ -15,6 +15,8 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Angular 2]]
     * [[Google Spreadsheet API]]
     * [[JavaScript]]
+    * C++
+      * [[C++ Smart References]]
     * [[Qt]]
     * [[LLVM]]
   * Script command
