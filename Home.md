@@ -16,7 +16,7 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
     * [[Google Spreadsheet API]]
     * [[JavaScript]]
     * C++
-      * [[C++ Smart References]]
+      * [[C++ Smart References|Cpp Smart References]]
     * [[Qt]]
     * [[LLVM]]
   * Script command
