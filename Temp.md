@@ -152,6 +152,8 @@ Google's data interchange format
 
 [縮略字大小寫之惑：LINQHelper還是LinqHelper？](http://blog.darkthread.net/post-2015-10-08-acronym-capital-convention.aspx)
 
+[A Guide to Naming Variables](https://a-nickels-worth.blogspot.tw/2016/04/a-guide-to-naming-variables.html)
+
 ## Guide
 
 [語意化版本 2.0.0](http://semver.org/lang/zh-TW/)
