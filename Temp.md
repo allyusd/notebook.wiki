@@ -284,6 +284,8 @@ Google's data interchange format
 
 [程序员的沟通之痛](https://juejin.im/post/58a066b3128fe1006597d17c)
 
+[架构师之路16年精选50篇](http://mp.weixin.qq.com/s/OlFKpcnBOgcPZmjvdzCCiA)
+
 []()
 
 []()
