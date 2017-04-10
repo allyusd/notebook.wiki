@@ -272,9 +272,10 @@ Google's data interchange format
 
 [TopCoder - Algorithm](http://www.topcoder.com/tc?d1=tutorials&d2=alg_index&module=Static)
 
-[]()
+[Amit’s Game Programming Information](http://www-cs-students.stanford.edu/~amitp/gameprog.html)
 
 []()
 
 []()
 
+[]()
