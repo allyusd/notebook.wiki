@@ -29,3 +29,6 @@ var newArray = oldArray.slice();
 a.unshift(34);
 
 [How can I add new array elements at the beginning of an array in JavaScript?](http://stackoverflow.com/questions/8073673/how-can-i-add-new-array-elements-at-the-beginning-of-an-array-in-javascript)
+
+## Ref
+[My giant JavaScript Basics course is now live on YouTube. And it’s 100% free.](https://medium.freecodecamp.com/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27)
