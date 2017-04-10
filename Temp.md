@@ -268,6 +268,10 @@ Google's data interchange format
 
 [多語系網頁在設計上該考慮什麼，才能有好的使用者體驗？](https://designtongue.me/ux-design-for-internationalization/)
 
+[Algo](https://www.coursera.org/course/algo)
+
+[TopCoder - Algorithm](http://www.topcoder.com/tc?d1=tutorials&d2=alg_index&module=Static)
+
 []()
 
 []()
