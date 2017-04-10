@@ -274,6 +274,16 @@ Google's data interchange format
 
 [Amit’s Game Programming Information](http://www-cs-students.stanford.edu/~amitp/gameprog.html)
 
+[超时，重试，熔断，限流](http://mp.weixin.qq.com/s/wIQIv4TAHRIqR_X9iSz3Hw)
+
+[Cloud Design Patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
+
+[秒杀系统的架构解决之道](http://mp.weixin.qq.com/s/58y6YE2tQnQCugNJu9xOGA)
+
+[成都Code Retreat之旅 2017-02-18](http://www.jianshu.com/p/384990436be7)
+
+[程序员的沟通之痛](https://juejin.im/post/58a066b3128fe1006597d17c)
+
 []()
 
 []()
