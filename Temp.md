@@ -80,6 +80,8 @@ Google's data interchange format
 
 [How to deploy HA PostgreSQL cluster on Kubernetes](https://medium.com/@SergeyNuzhdin/3bf9ed60c64f)
 
+[和我一步步部署 kubernetes集群](https://github.com/rootsongjc/follow-me-install-kubernetes-cluster)
+
 ## Docker
 
 [通过 docker-compose 进行快速原型设计](https://linux.cn/article-7939-1.html)
