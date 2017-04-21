@@ -35,6 +35,9 @@ Computer science [(Wiki)](https://en.wikipedia.org/wiki/Computer_science)
   * [[Translation]]
 * [[Tools]]
   * [[SSH Server]]
+* Cloud Platform
+  * Amazon Web Services Cloud
+  * [[Google Cloud Platform]]
 
 [[地域性技術社群|Local community]]
 
