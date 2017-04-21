@@ -1,0 +1,1 @@
+[Google Cloud Platform in Practice](https://www.gitbook.com/book/gcpug-tw/google-cloud-platform-in-practice/details)
